@@ -17,6 +17,7 @@
 
 **Synapse80 (formerly 8080-5-CI-App)** is an AI-native integrated development environment crafted specifically for the **Intel 8080, Intel 8085, and Soviet КР580ВМ80А** microprocessor families.
 Designed to bridge modern developer ergonomics with classic 8-bit hardware, Synapse80 brings everything you need into a single workspace—from writing and optimizing assembly code with AI assistance to step-by-step emulation and live hardware debugging.
+
 ***Key Capabilities***:
 - **AI-Native Assembly Assistant**: Context-aware code generation, cycle optimization, and instruction explanations tailored for 8080/8085 architectures.
 - **Macro Assembler**: Fast assembly with rich macro support, clean diagnostics, and instant symbol resolution.
@@ -29,6 +30,7 @@ Designed to bridge modern developer ergonomics with classic 8-bit hardware, Syna
 
 **Synapse80 (ранее 8080-5-CI-App)** — это современная AI-native среда разработки, созданная специально для микропроцессоров Intel 8080, Intel 8085 и их советских аналогов КР580ВМ80А.
 Проект объединяет эргономику современных инструментов с возможностями классического 8-битного железа: от написания и оптимизации кода на ассемблере с помощью ИИ до пошаговой эмуляции и отладки на реальных платах.
+
 ***Ключевые возможности***:
 - **AI-ассистент для ассемблера** генерация кода, подсчет и оптимизация тактов, разбор инструкций с учетом специфики 8080/8085.
 - **Макроассемблер**: быстрая сборка, развитая система макросов, понятная диагностика ошибок и навигация по меткам.
