@@ -1,4 +1,4 @@
-﻿# i8080-5 CI
+﻿# Synapse80 (formerly 8080-5-CI-App)
 
 <p align="center">
   <img src="logo.svg" width="200" alt="8080-5 CI Logo"/>
@@ -13,11 +13,11 @@
 
 ## English
 
-**i8080-5 CI** (i8080-5 Control Interface) — a comprehensive Master Controller for the i8080-5 hardware platform. Combines a full i8080/i8085 CPU emulator, interactive debugger, two-pass assembler (GUI and CLI), real-hardware bridge, and AI integration (MCP server) in a single desktop application.
+**Synapse80 (formerly 8080-5-CI-App)** — a comprehensive Master Controller for the i8080-5 hardware platform. Combines a full i8080/i8085 CPU emulator, interactive debugger, two-pass assembler (GUI and CLI), real-hardware bridge, and AI integration (MCP server) in a single desktop application.
 
 ## Русский
 
-**i8080-5 CI** (i8080-5 Control Interface) — комплексная среда управления аппаратной платформой i8080-5: эмулятор i8080/i8085 CPU, отладчик, двухпроходный ассемблер (GUI и CLI), мост к реальному устройству и интеграция с AI-ассистентами в одном приложении.
+**Synapse80 (ранее 8080-5-CI-App)** — комплексная среда управления аппаратной платформой i8080-5: эмулятор i8080/i8085 CPU, отладчик, двухпроходный ассемблер (GUI и CLI), мост к реальному устройству и интеграция с AI-ассистентами в одном приложении.
 
 ---
 
