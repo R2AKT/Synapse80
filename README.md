@@ -13,7 +13,7 @@
 
 ## English
 
-**Synapse80 (formerly 8080-5-CI-App)** — a comprehensive Master Controller for the i8080-5 hardware platform. Combines a full i8080/i8085 CPU emulator, interactive debugger, two-pass assembler (GUI and CLI), real-hardware bridge, and AI integration (MCP server) in a single desktop application.
+**Synapse80 (formerly 8080-5-CI-App)** — a comprehensive Master Controller for the i8080/8085 hardware platform. Combines a full i8080/i8085 CPU emulator, interactive debugger, two-pass assembler (GUI and CLI), real-hardware bridge, and AI integration (MCP server) in a single desktop application.
 
 **Synapse80 (formerly 8080-5-CI-App)** is an AI-native integrated development environment crafted specifically for the **Intel 8080, Intel 8085, and Soviet КР580ВМ80А** microprocessor families.
 Designed to bridge modern developer ergonomics with classic 8-bit hardware, Synapse80 brings everything you need into a single workspace—from writing and optimizing assembly code with AI assistance to step-by-step emulation and live hardware debugging.
@@ -25,7 +25,7 @@ Designed to bridge modern developer ergonomics with classic 8-bit hardware, Syna
 
 ## Русский
 
-**Synapse80 (ранее 8080-5-CI-App)** — комплексная среда управления аппаратной платформой i8080-5: эмулятор i8080/i8085 CPU, отладчик, двухпроходный ассемблер (GUI и CLI), мост к реальному устройству и интеграция с AI-ассистентами в одном приложении.
+**Synapse80 (ранее 8080-5-CI-App)** — комплексная среда управления аппаратной платформой i8080/8085: эмулятор i8080/i8085 CPU, отладчик, двухпроходный ассемблер (GUI и CLI), мост к реальному устройству и интеграция с AI-ассистентами в одном приложении.
 
 **Synapse80 (ранее 8080-5-CI-App)** — это современная AI-native среда разработки, созданная специально для микропроцессоров Intel 8080, Intel 8085 и их советских аналогов КР580ВМ80А.
 Проект объединяет эргономику современных инструментов с возможностями классического 8-битного железа: от написания и оптимизации кода на ассемблере с помощью ИИ до пошаговой эмуляции и отладки на реальных платах.
